@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flappy Bird Web Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell" aria-label="Flappy Bird game">
+    <header class="score-board">
+      <span>Score</span>
+      <strong id="score">0</strong>
+    </header>
+
+    <canvas id="gameCanvas" width="420" height="640" aria-label="Flappy Bird canvas"></canvas>
+
+    <section id="overlay" class="overlay is-visible" aria-live="polite">
+      <div class="panel">
+        <h1 id="overlayTitle">Flappy Bird</h1>
+        <p id="overlayMessage">按空格键或点击屏幕让小鸟飞起来</p>
+        <button id="restartButton" type="button">Start Game</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
